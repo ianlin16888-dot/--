@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>課程登入系統 - 作業範本</title>
+    <style>
+        /* 1. 基礎設定 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft JhengHei", Arial, sans-serif;
+            background-color: #a01d22; /* 模擬學校的主色調 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* 2. 登入卡片容器 */
+        .login-card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        /* 3. Logo 樣式 */
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #a01d22;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* 4. 表單輸入框 */
+        .input-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box; /* 確保 padding 不會撐破寬度 */
+            font-size: 16px;
+        }
+
+        /* 5. 登入按鈕 */
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #a01d22;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .login-btn:hover {
+            background-color: #7d161a;
+        }
+
+        /* 6. 輔助文字 */
+        .footer-text {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <div class="logo">
+            <span>🎓</span> 學習平台登入
+        </div>
+        
+        <form action="#">
+            <div class="input-group">
+                <input type="text" placeholder="學號 / 帳號 (NID)" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="密碼" required>
+            </div>
+            <button type="submit" class="login-btn">登入系統</button>
+        </form>
+
+        <div class="footer-text">
+            請使用您的帳號密碼登入。<br>
+            <a href="#" style="color: #a01d22;">忘記密碼？</a>
+        </div>
+    </div>
+
+</body>
+</html>
